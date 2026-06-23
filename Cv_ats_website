@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATS-Friendly CV Templates | Romany Sherif</title>
+  <meta name="description" content="Professional ATS-friendly CV templates by Romany Sherif. Clean, recruiter-ready, and designed to help your resume stay readable by Applicant Tracking Systems." />
+  <style>
+    :root{
+      --white:#ffffff;
+      --offwhite:#fcfbff;
+      --section:#f4effb;
+      --section-2:#efe8fa;
+      --text:#2f2444;
+      --muted:#6d6283;
+      --border:#e7dcf8;
+      --accent:#7c4dff;
+      --accent-dark:#673de0;
+      --accent-soft:#efe7ff;
+      --success:#5b4b7e;
+      --shadow:0 12px 30px rgba(64, 34, 108, 0.08);
+      --radius:22px;
+      --radius-sm:14px;
+      --max:1180px;
+    }
+
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color:var(--text);
+      background:linear-gradient(180deg,var(--offwhite) 0%, #ffffff 45%, var(--offwhite) 100%);
+      line-height:1.65;
+    }
+
+    a{text-decoration:none;color:inherit}
+    img{max-width:100%}
+    .container{
+      width:min(var(--max), calc(100% - 32px));
+      margin-inline:auto;
+    }
+
+    .topbar{
+      position:sticky;
+      top:0;
+      z-index:50;
+      backdrop-filter: blur(12px);
+      background:rgba(255,255,255,.88);
+      border-bottom:1px solid rgba(124,77,255,.08);
+    }
+
+    .nav{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      min-height:74px;
+    }
+
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      font-weight:800;
+      letter-spacing:.2px;
+    }
+
+    .brand-badge{
+      width:38px;
+      height:38px;
+      border-radius:12px;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(135deg, var(--accent) 0%, #9d7bff 100%);
+      color:#fff;
+      font-size:14px;
+      box-shadow:var(--shadow);
+    }
+
+    .nav-links{
+      display:flex;
+      align-items:center;
+      gap:18px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    .nav-links a:hover{color:var(--text)}
+    .nav-cta{
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap:10px;
+      padding:14px 20px;
+      border-radius:16px;
+      font-weight:700;
+      font-size:15px;
+      border:1px solid transparent;
+      transition:.25s ease;
+      cursor:pointer;
+    }
+
+    .btn-primary{
+      background:var(--accent);
+      color:#fff;
+      box-shadow:0 10px 22px rgba(124,77,255,.22);
+    }
+
+    .btn-primary:hover{
+      background:var(--accent-dark);
+      transform:translateY(-1px);
+    }
+
+    .btn-secondary{
+      background:#fff;
+      color:var(--text);
+      border-color:var(--border);
+    }
+
+    .btn-secondary:hover{
+      background:var(--section);
+    }
+
+    .hero{
+      padding:72px 0 48px;
+    }
+
+    .hero-grid{
+      display:grid;
+      grid-template-columns:1.15fr .85fr;
+      gap:28px;
+      align-items:center;
+    }
+
+    .eyebrow{
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      padding:10px 14px;
+      border-radius:999px;
+      background:var(--accent-soft);
+      color:var(--accent-dark);
+      font-size:13px;
+      font-weight:700;
+      margin-bottom:18px;
+    }
+
+    h1{
+      font-size:clamp(34px, 5vw, 60px);
+      line-height:1.04;
+      margin:0 0 14px;
+      letter-spacing:-1.4px;
+    }
+
+    .hero p.lead{
+      font-size:18px;
+      color:var(--muted);
+      max-width:720px;
+      margin:0 0 24px;
+    }
+
+    .hero-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      margin:22px 0 24px;
+    }
+
+    .trust-row{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:12px;
+      margin-top:18px;
+    }
+
+    .trust-item{
+      background:#fff;
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:14px 16px;
+      color:var(--muted);
+      font-size:14px;
+      box-shadow:var(--shadow);
+    }
+
+    .hero-card{
+      background:linear-gradient(180deg,#fff 0%, #faf7ff 100%);
+      border:1px solid var(--border);
+      border-radius:28px;
+      padding:24px;
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .glow{
+      position:absolute;
+      inset:auto -40px -60px auto;
+      width:180px;
+      height:180px;
+      background:radial-gradient(circle, rgba(124,77,255,.18) 0%, rgba(124,77,255,0) 70%);
+      pointer-events:none;
+    }
+
+    .mini-window{
+      border:1px solid var(--border);
+      border-radius:20px;
+      background:#fff;
+      padding:18px;
+      margin-bottom:16px;
+    }
+
+    .mini-window .dots{
+      display:flex;
+      gap:8px;
+      margin-bottom:14px;
+    }
+
+    .mini-window .dots span{
+      width:10px;
+      height:10px;
+      border-radius:50%;
+      background:#ddd4ef;
+    }
+
+    .template-preview{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:12px;
+    }
+
+    .template-box{
+      background:var(--section);
+      border:1px solid var(--border);
+      border-radius:18px;
+      padding:14px;
+      min-height:160px;
+    }
+
+    .line{
+      height:10px;
+      border-radius:999px;
+      background:#dacbf7;
+      margin-bottom:10px;
+    }
+
+    .line.sm{width:42%}
+    .line.md{width:68%}
+    .line.lg{width:88%}
+    .line.white{background:#fff}
+    .pill-row{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin-top:10px;
+    }
+
+    .pill{
+      font-size:12px;
+      padding:7px 10px;
+      border-radius:999px;
+      background:var(--accent-soft);
+      color:var(--accent-dark);
+      font-weight:700;
+    }
+
+    section{
+      padding:34px 0;
+    }
+
+    .section-title{
+      font-size:clamp(28px, 3vw, 42px);
+      line-height:1.12;
+      margin:0 0 10px;
+      letter-spacing:-.8px;
+    }
+
+    .section-sub{
+      color:var(--muted);
+      max-width:780px;
+      margin:0 0 24px;
+      font-size:17px;
+    }
+
+    .card-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .card{
+      background:#fff;
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:22px;
+      box-shadow:var(--shadow);
+    }
+
+    .soft-card{
+      background:linear-gradient(180deg,var(--section) 0%, #fff 100%);
+    }
+
+    .card h3{
+      margin:0 0 10px;
+      font-size:20px;
+      letter-spacing:-.3px;
+    }
+
+    .card p{
+      margin:0;
+      color:var(--muted);
+      font-size:15px;
+    }
+
+    .icon{
+      width:44px;
+      height:44px;
+      border-radius:14px;
+      background:var(--accent-soft);
+      display:grid;
+      place-items:center;
+      color:var(--accent-dark);
+      font-weight:800;
+      margin-bottom:14px;
+    }
+
+    .alt-section{
+      background:linear-gradient(180deg, rgba(244,239,251,.75), rgba(255,255,255,.8));
+      border-top:1px solid rgba(124,77,255,.08);
+      border-bottom:1px solid rgba(124,77,255,.08);
+    }
+
+    .list{
+      display:grid;
+      gap:14px;
+    }
+
+    .list-item{
+      display:flex;
+      gap:14px;
+      align-items:flex-start;
+      padding:16px 18px;
+      border-radius:18px;
+      background:#fff;
+      border:1px solid var(--border);
+      box-shadow:var(--shadow);
+    }
+
+    .check{
+      width:28px;
+      height:28px;
+      min-width:28px;
+      border-radius:10px;
+      background:var(--accent-soft);
+      color:var(--accent-dark);
+      display:grid;
+      place-items:center;
+      font-size:14px;
+      font-weight:800;
+      margin-top:2px;
+    }
+
+    .list-item strong{
+      display:block;
+      margin-bottom:4px;
+      font-size:16px;
+    }
+
+    .list-item span{
+      color:var(--muted);
+      font-size:15px;
+    }
+
+    .comparison{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:18px;
+      margin-top:20px;
+    }
+
+    .compare-card{
+      border-radius:22px;
+      padding:22px;
+      border:1px solid var(--border);
+      box-shadow:var(--shadow);
+      background:#fff;
+    }
+
+    .compare-card.good{
+      background:linear-gradient(180deg,#ffffff 0%, #f7f2ff 100%);
+    }
+
+    .compare-card.bad{
+      background:linear-gradient(180deg,#ffffff 0%, #fff7fb 100%);
+    }
+
+    .compare-card ul{
+      margin:12px 0 0;
+      padding-left:18px;
+      color:var(--muted);
+    }
+
+    .features{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:18px;
+    }
+
+    .proof-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:18px;
+    }
+
+    .quote{
+      position:relative;
+      background:#fff;
+      border:1px solid var(--border);
+      border-radius:22px;
+      padding:22px;
+      box-shadow:var(--shadow);
+    }
+
+    .quote .mark{
+      font-size:34px;
+      line-height:1;
+      color:#c8b5f8;
+      margin-bottom:8px;
+      font-weight:800;
+    }
+
+    .quote p{
+      color:var(--muted);
+      margin:0 0 14px;
+    }
+
+    .quote .who{
+      font-size:14px;
+      color:var(--text);
+      font-weight:700;
+    }
+
+    .audience{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+    }
+
+    .audience .card{
+      text-align:center;
+    }
+
+    .about-box{
+      display:grid;
+      grid-template-columns:.85fr 1.15fr;
+      gap:20px;
+      align-items:center;
+      background:linear-gradient(135deg, #ffffff 0%, #f5efff 100%);
+    }
+
+    .about-avatar{
+      width:100%;
+      min-height:220px;
+      border-radius:22px;
+      background:linear-gradient(135deg, #e9ddff 0%, #fbf9ff 100%);
+      border:1px solid var(--border);
+      display:grid;
+      place-items:center;
+      color:var(--accent-dark);
+      font-size:28px;
+      font-weight:900;
+      letter-spacing:.5px;
+    }
+
+    .faq{
+      display:grid;
+      gap:14px;
+    }
+
+    .faq-item{
+      border:1px solid var(--border);
+      border-radius:18px;
+      background:#fff;
+      box-shadow:var(--shadow);
+      overflow:hidden;
+    }
+
+    .faq-q{
+      width:100%;
+      text-align:left;
+      padding:18px 20px;
+      border:0;
+      background:#fff;
+      color:var(--text);
+      font-size:16px;
+      font-weight:700;
+      cursor:pointer;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:16px;
+    }
+
+    .faq-q span:last-child{
+      color:var(--accent-dark);
+      font-size:20px;
+    }
+
+    .faq-a{
+      display:none;
+      padding:0 20px 18px;
+      color:var(--muted);
+      font-size:15px;
+    }
+
+    .faq-item.active .faq-a{display:block}
+    .faq-item.active .faq-q{background:#fcfaff}
+
+    .cta-section{
+      padding:56px 0 76px;
+    }
+
+    .cta-box{
+      background:linear-gradient(135deg, #2f2444 0%, #4d3971 55%, #6f49cf 100%);
+      color:#fff;
+      border-radius:32px;
+      padding:38px;
+      box-shadow:0 22px 48px rgba(52, 29, 89, 0.22);
+      position:relative;
+      overflow:hidden;
+    }
+
+    .cta-box::after{
+      content:"";
+      position:absolute;
+      right:-50px;
+      top:-30px;
+      width:220px;
+      height:220px;
+      background:radial-gradient(circle, rgba(255,255,255,.18) 0%, rgba(255,255,255,0) 70%);
+    }
+
+    .cta-box h2{
+      margin:0 0 10px;
+      font-size:clamp(28px, 4vw, 42px);
+      line-height:1.1;
+      letter-spacing:-.8px;
+    }
+
+    .cta-box p{
+      margin:0 0 20px;
+      color:rgba(255,255,255,.82);
+      max-width:780px;
+    }
+
+    .cta-actions{
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+    }
+
+    .cta-section .btn-primary{
+      background:#fff;
+      color:var(--accent-dark);
+      box-shadow:none;
+    }
+
+    .cta-section .btn-secondary{
+      background:rgba(255,255,255,.08);
+      color:#fff;
+      border-color:rgba(255,255,255,.16);
+    }
+
+    .tiny{
+      font-size:12px;
+      color:var(--muted);
+      margin-top:16px;
+    }
+
+    footer{
+      padding:24px 0 44px;
+      color:var(--muted);
+      font-size:14px;
+    }
+
+    footer .foot{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+      border-top:1px solid rgba(124,77,255,.1);
+      padding-top:20px;
+    }
+
+    @media (max-width: 980px){
+      .hero-grid,
+      .about-box,
+      .card-grid,
+      .proof-grid,
+      .audience,
+      .trust-row,
+      .features,
+      .comparison{
+        grid-template-columns:1fr;
+      }
+
+      .nav-links{
+        display:none;
+      }
+
+      .hero{
+        padding-top:42px;
+      }
+
+      .template-preview{
+        grid-template-columns:1fr;
+      }
+    }
+
+    @media (max-width: 640px){
+      .container{
+        width:min(var(--max), calc(100% - 20px));
+      }
+
+      .nav{
+        min-height:68px;
+      }
+
+      .btn{
+        width:100%;
+      }
+
+      .nav-cta .btn{
+        width:auto;
+        padding:12px 16px;
+      }
+
+      .hero-actions,
+      .cta-actions{
+        flex-direction:column;
+      }
+
+      h1{
+        letter-spacing:-1px;
+      }
+
+      .hero p.lead,
+      .section-sub{
+        font-size:16px;
+      }
+
+      .cta-box{
+        padding:26px 18px;
+        border-radius:24px;
+      }
+
+      .card,
+      .compare-card,
+      .hero-card{
+        padding:18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container nav">
+      <a href="#" class="brand">
+        <div class="brand-badge">RS</div>
+        <span>Romany Sherif</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#why-ats">Why ATS</a>
+        <a href="#must-have">CV Rules</a>
+        <a href="#product">What You Get</a>
+        <a href="#faq">FAQ</a>
+      </div>
+
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="#final-cta">Get the ATS CV Pack</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="eyebrow">ATS-ready • Mobile-friendly • Modern resume system</div>
+        <h1>CV Templates Built to Stay Clean, Clear, and ATS-Friendly</h1>
+        <p class="lead">
+          Stop guessing what recruiters or resume scanners want. Get a smarter CV pack designed to help your resume stay readable, keyword-aware, and easy to customize for real job applications.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#final-cta" class="btn btn-primary">Get the ATS CV Pack</a>
+          <a href="#product" class="btn btn-secondary">Preview the Templates</a>
+        </div>
+
+        <div class="trust-row">
+          <div class="trust-item">Designed with ATS best-practice structure in mind</div>
+          <div class="trust-item">Clean, editable layouts for students, grads, and professionals</div>
+          <div class="trust-item">Created under the personal brand of Romany Sherif</div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="glow"></div>
+        <div class="mini-window">
+          <div class="dots">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="template-preview">
+            <div class="template-box">
+              <div class="line lg"></div>
+              <div class="line md"></div>
+              <div class="line sm"></div>
+              <div class="line white lg" style="margin-top:18px;"></div>
+              <div class="line white md"></div>
+              <div class="line white lg"></div>
+              <div class="pill-row">
+                <span class="pill">Single Column</span>
+                <span class="pill">Keyword Ready</span>
+              </div>
+            </div>
+            <div class="template-box" style="background:#fff;">
+              <div class="line lg"></div>
+              <div class="line sm"></div>
+              <div class="line md"></div>
+              <div class="line lg" style="margin-top:18px;"></div>
+              <div class="line md"></div>
+              <div class="line sm"></div>
+              <div class="pill-row">
+                <span class="pill">Easy to Edit</span>
+                <span class="pill">Recruiter Clean</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card soft-card">
+          <h3>Why this matters</h3>
+          <p>
+            A beautiful CV is not enough if a system cannot read it properly. Strong formatting, clear sections, and role-specific wording can make your resume easier to process before a recruiter ever sees it.
+          </p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="why-ats" class="alt-section">
+    <div class="container">
+      <h2 class="section-title">What is ATS — and why should your CV care?</h2>
+      <p class="section-sub">
+        ATS stands for Applicant Tracking System. Many employers use it to store, scan, sort, and search resumes before shortlisting candidates. If your CV uses unclear structure, weak keywords, or difficult formatting, parts of it may be harder to parse correctly.
+      </p>
+
+      <div class="card-grid">
+        <div class="card">
+          <div class="icon">01</div>
+          <h3>It reads structure first</h3>
+          <p>
+            Standard sections like Work Experience, Education, Skills, and Certifications help systems understand where your information belongs.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="icon">02</div>
+          <h3>It looks for relevance</h3>
+          <p>
+            Keywords related to the job title, tools, responsibilities, and core skills can improve how well your CV matches a target role.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="icon">03</div>
+          <h3>It rewards clarity</h3>
+          <p>
+            Clean formatting, readable fonts, and simple layouts reduce friction for both automated systems and human recruiters.
+          </p>
+        </div>
+      </div>
+
+      <div class="comparison">
+        <div class="compare-card good">
+          <h3>ATS-Friendly CV</h3>
+          <ul>
+            <li>Simple single-column structure</li>
+            <li>Clear job titles and dates</li>
+            <li>Role-specific keywords used naturally</li>
+            <li>Readable typography and standard section headings</li>
+            <li>Easy to tailor for each application</li>
+          </ul>
+        </div>
+
+        <div class="compare-card bad">
+          <h3>Overdesigned CV</h3>
+          <ul>
+            <li>Complex columns, graphics, or text boxes</li>
+            <li>Fancy icons replacing important labels</li>
+            <li>Weak keyword alignment with the job description</li>
+            <li>Important content hidden in difficult layouts</li>
+            <li>Looks impressive, but may scan poorly</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="must-have">
+    <div class="container">
+      <h2 class="section-title">What your CV must include to stay ATS-friendly</h2>
+      <p class="section-sub">
+        These are the core points your resume should respect if you want it to be cleaner, stronger, and easier to scan.
+      </p>
+
+      <div class="list">
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Use standard section headings</strong>
+            <span>Stick to familiar labels like Summary, Work Experience, Education, Skills, and Certifications.</span>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Add role-specific keywords</strong>
+            <span>Mirror the language of the job description naturally, especially tools, responsibilities, and required skills.</span>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Keep the layout simple and single-column</strong>
+            <span>A clean structure is usually easier for software to read and easier for recruiters to review quickly.</span>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Use readable, professional fonts</strong>
+            <span>Choose simple fonts and maintain consistent spacing, size, and hierarchy.</span>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Avoid tables, text boxes, and decorative graphics</strong>
+            <span>These design elements can sometimes create parsing issues or hide key information.</span>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Write clear dates and job titles</strong>
+            <span>Use consistent date formatting and make job titles easy to identify at a glance.</span>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Show measurable achievements</strong>
+            <span>Use bullet points that highlight outcomes, impact, growth, or numbers when possible.</span>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Use the right file format when applying</strong>
+            <span>Some employers prefer PDF, while others may request DOCX. Always check the job post first.</span>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Keep contact details easy to find</strong>
+            <span>Your full name, email, phone number, location, and relevant LinkedIn link should be clearly visible.</span>
+          </div>
+        </div>
+
+        <div class="list-item">
+          <div class="check">✓</div>
+          <div>
+            <strong>Tailor your summary for the target role</strong>
+            <span>Your profile summary should match the role you want, not sound generic across every job.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="product" class="alt-section">
+    <div class="container">
+      <h2 class="section-title">What you get inside the ATS CV Templates pack</h2>
+      <p class="section-sub">
+        Built for people who want a clean start, faster customization, and a more professional application process.
+      </p>
+
+      <div class="features">
+        <div class="card">
+          <div class="icon">A</div>
+          <h3>Editable CV templates</h3>
+          <p>Professionally structured layouts that are easy to customize for different roles and experience levels.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">B</div>
+          <h3>ATS-conscious formatting</h3>
+          <p>Sections are organized with readability and practical resume-scanning principles in mind.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">C</div>
+          <h3>Guidance notes</h3>
+          <p>Helpful prompts show you what to write in each section instead of leaving you staring at a blank page.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">D</div>
+          <h3>Keyword prompts</h3>
+          <p>Simple reminders to help you align your CV with the job description more effectively.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">E</div>
+          <h3>Cover letter bonus</h3>
+          <p>A matching starting point for a clean, job-ready cover letter that feels consistent with your CV.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">F</div>
+          <h3>Quick-start checklist</h3>
+          <p>A short checklist to help you review formatting, wording, and submission basics before you apply.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proof">
+    <div class="container">
+      <h2 class="section-title">Social proof — presented honestly</h2>
+      <p class="section-sub">
+        This section is intentionally designed to look polished without inventing numbers, fake reviews, or unverified results. You can replace these blocks later with real testimonials, screenshots, or customer outcomes.
+      </p>
+
+      <div class="proof-grid">
+        <div class="quote">
+          <div class="mark">“</div>
+          <p>Add your first real testimonial here once a customer uses the template and shares feedback.</p>
+          <div class="who">Placeholder for customer review</div>
+        </div>
+
+        <div class="quote">
+          <div class="mark">“</div>
+          <p>Designed for early job seekers, fresh graduates, and anyone who wants a cleaner CV without overdesign.</p>
+          <div class="who">Positioning-based proof block</div>
+        </div>
+
+        <div class="quote">
+          <div class="mark">“</div>
+          <p>Built around widely recommended ATS best practices such as simple structure, standard headings, and keyword clarity.</p>
+          <div class="who">Best-practice credibility block</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="for-who" class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Who this pack is for</h2>
+      <p class="section-sub">
+        If you want a CV that feels professional without becoming visually messy, this is made for you.
+      </p>
+
+      <div class="audience">
+        <div class="card">
+          <div class="icon">🎓</div>
+          <h3>Students</h3>
+          <p>Perfect for internships, training programs, and first-job applications.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🚀</div>
+          <h3>Fresh Graduates</h3>
+          <p>Start with a clear structure that helps you present potential, projects, and skills properly.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">🔄</div>
+          <h3>Career Switchers</h3>
+          <p>Reposition your experience with a cleaner summary and stronger keyword alignment.</p>
+        </div>
+
+        <div class="card">
+          <div class="icon">💼</div>
+          <h3>Freelancers</h3>
+          <p>Useful if you are moving from project-based work into corporate or in-house roles.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="card about-box">
+        <div class="about-avatar">RS</div>
+        <div>
+          <h2 class="section-title" style="font-size:34px; margin-bottom:8px;">About Romany Sherif</h2>
+          <p class="section-sub" style="margin-bottom:0;">
+            Romany Sherif is presented here as a personal brand focused on practical, career-oriented digital products. The goal of this CV pack is simple: help people build smarter, cleaner, more confident resumes that are easier to customize and easier to read.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-section">
+    <div class="container">
+      <h2 class="section-title">Frequently asked questions</h2>
+      <p class="section-sub">
+        A few common questions people ask before choosing CV templates or learning more about ATS.
+      </p>
+
+      <div class="faq">
+        <div class="faq-item active">
+          <button class="faq-q">
+            <span>What is ATS in simple terms?</span>
+            <span>−</span>
+          </button>
+          <div class="faq-a">
+            ATS means Applicant Tracking System. It is software many employers use to collect and organize resumes, search by keywords, and manage candidates before shortlisting.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Will one template fit every job application?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            Not perfectly. A strong template gives you a clean foundation, but you should still tailor keywords, summary lines, and achievements for each role.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Can I use Canva for my CV?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            You can, but you should be careful. Some highly decorative Canva designs may look attractive while creating structure or parsing issues. Simple layouts are usually safer.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Is PDF or DOCX better for ATS?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            It depends on the employer’s instructions. Many systems can handle PDF, while some employers still prefer DOCX. Always follow the job post if a format is specified.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Are colors, icons, and graphics safe?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            Light, minimal styling can be fine, but too many icons, columns, charts, tables, or text boxes may reduce clarity. Clean and simple usually wins.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Will this template guarantee interviews?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            No template can guarantee interviews. What it can do is give you a cleaner structure, stronger presentation, and a better starting point for tailoring your application.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Do I need to change keywords for every job?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            Yes, in most cases. Small adjustments based on the job description can make your resume more relevant and more aligned with the role.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q">
+            <span>Is this beginner-friendly?</span>
+            <span>+</span>
+          </button>
+          <div class="faq-a">
+            Yes. The product is designed to be easy for students, fresh graduates, and non-designers who want a simpler and more professional resume process.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="final-cta" class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Start with a smarter CV, not a messier one</h2>
+        <p>
+          Build a resume that looks professional, reads clearly, and gives you a stronger starting point for real applications. If you want a CV that feels modern without becoming overloaded, this pack was made for that.
+        </p>
+
+        <div class="cta-actions">
+          <a href="#" class="btn btn-primary">Get the ATS CV Pack</a>
+          <a href="#" class="btn btn-secondary">Preview the Templates</a>
+        </div>
+
+        <div class="tiny">
+          Disclaimer: ATS compatibility can vary by employer system, file format, and how well your resume is tailored to a specific job description.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot">
+      <div>© 2026 Romany Sherif. All rights reserved.</div>
+      <div>Clean CV systems • Practical resume design • ATS-aware structure</div>
+    </div>
+  </footer>
+
+  <script>
+    const faqItems = document.querySelectorAll('.faq-item');
+    faqItems.forEach(item => {
+      const btn = item.querySelector('.faq-q');
+      btn.addEventListener('click', () => {
+        const isActive = item.classList.contains('active');
+        faqItems.forEach(i => {
+          i.classList.remove('active');
+          i.querySelector('.faq-q span:last-child').textContent = '+';
+        });
+        if (!isActive) {
+          item.classList.add('active');
+          item.querySelector('.faq-q span:last-child').textContent = '−';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
